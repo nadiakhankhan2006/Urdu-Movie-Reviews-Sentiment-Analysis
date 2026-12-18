@@ -91,6 +91,9 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 **Urdu Font:** The notebook uses `arial.ttf` for Urdu word cloud generation. If the font is not available on your system, you can download an Urdu-compatible font from [Google Fonts – Noto Nastaliq Urdu](https://fonts.google.com/noto/specimen/Noto+Nastaliq+Urdu).
+## Dataset
+The IMDb Urdu Movie Reviews dataset is available on Kaggle.
+https://www.kaggle.com/datasets/akkefa/imdb-dataset-of-50k-movie-translated-urdu-reviews
 
 ## Future Improvements
 
