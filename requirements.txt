@@ -1,0 +1,9 @@
+
+pandas
+numpy
+matplotlib
+scikit-learn
+wordcloud
+arabic-reshaper
+python-bidi
+jupyter
